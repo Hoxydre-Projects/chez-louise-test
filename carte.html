@@ -10,6 +10,36 @@
 <link rel="stylesheet" href="style.css">
 <script src="kit.js" defer></script>
 <link rel="stylesheet" href="biblio/bouton-volet.css">
+<style>
+.compo-8db0b132 { background: #A7B49B; color: #263B30; overflow: clip; padding: 0; background-image: repeating-linear-gradient(90deg,#fff1 0 1px,transparent 1px 4px),linear-gradient(125deg,#D6DDCA,#A7B49B 60%,#8FA08A); }
+.compo-8db0b132 .carnet { position: relative; display: grid; max-width: 86rem; margin: auto; align-items: center; padding: 2.5rem 6vw 3.5rem; isolation: isolate; }
+.compo-8db0b132 .illustration { width: 79%; height: 15rem; margin: 0 auto -2.7rem; position: relative; overflow: hidden; border-radius: 50% 50% 0 0 / 55% 55% 0 0; box-shadow: .8rem 1rem 2rem #263B3030; }
+.compo-8db0b132 .illustration img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 55%; }
+.compo-8db0b132 .bord { position: absolute; inset: .7rem; border: 1px solid #fff8e7aa; border-radius: inherit; pointer-events: none; }
+.compo-8db0b132 .feuillet { position: relative; box-sizing: border-box; padding: 2rem 1.3rem 1.5rem; background-color: #FBF3DF; background-image: linear-gradient(95deg,#9D77431C,transparent 14%,#ffffff40 70%,#9D774318),repeating-linear-gradient(22deg,#7d543007 0 1px,transparent 1px 3px); box-shadow: .8rem 1.1rem 1.5rem #263B3035; outline: 1px solid #862D3C55; outline-offset: -.55rem; }
+.compo-8db0b132 .feuillet h2 { font: 800 clamp(2.35rem,9vw,5.3rem)/.98 var(--titre); color: #862D3C; letter-spacing: -.045em; margin: 0 0 1rem; max-width: 12ch; }
+.compo-8db0b132 .feuillet p { font: 500 1rem/1.5 var(--corps); max-width: 43ch; margin: .5rem 0 1.3rem; }
+.compo-8db0b132 .feuillet details { border-top: 1px solid #862D3C50; }
+.compo-8db0b132 .feuillet summary { position: relative; cursor: pointer; list-style: none; padding: 1rem 1.6rem 1rem 0; font: 700 1.2rem/1.25 var(--titre); color: #263B30; }
+.compo-8db0b132 .feuillet summary::-webkit-details-marker { display: none; }
+.compo-8db0b132 .feuillet summary:after { content: '+'; position: absolute; right: .1rem; color: #862D3C; top: .8rem; font: 600 1.6rem var(--corps); transition: transform .3s; }
+.compo-8db0b132 .feuillet details[open] summary:after { transform: rotate(45deg); }
+.compo-8db0b132 .feuillet summary:hover, .compo-8db0b132 .feuillet details[open] summary { color: #862D3C; }
+.compo-8db0b132 .feuillet summary:focus-visible { outline: 2px solid #862D3C; outline-offset: 3px; }
+.compo-8db0b132 .feuillet details[open] p { animation: compo-8db0b132-deplier .35s ease-out; }
+.compo-8db0b132 .feuillet dfn { font-style: normal; text-decoration: underline dotted; text-underline-offset: .2em; cursor: help; }
+@keyframes compo-8db0b132-deplier { from { transform: translateY(-.5rem); opacity: .3; } to { transform: translateY(0); opacity: 1; } }
+@media(min-width:52rem) { .compo-8db0b132 .carnet { grid-template-columns: .9fr 1.1fr; padding: 5rem 6vw 6rem; }
+.compo-8db0b132 .illustration { width: 110%; height: clamp(29rem,44vw,40rem); margin: 0 -10% 0 0; transform: rotate(-5deg); border-radius: 50% 50% 2% 2% / 38% 38% 2% 2%; }
+.compo-8db0b132 .feuillet { padding: 3.6rem clamp(2rem,4vw,4rem); transform: rotate(1.5deg); }
+.compo-8db0b132 .feuillet h2 { font-size: clamp(3rem,5vw,5.3rem); }
+.compo-8db0b132 .feuillet p { font-size: 1.1rem; }
+.compo-8db0b132 .feuillet summary { font-size: 1.4rem; padding-block: 1.25rem; }
+.compo-8db0b132 .feuillet summary:after { top: 1rem; } }
+@media(prefers-reduced-motion:reduce) { .compo-8db0b132 .feuillet details[open] p { animation: none; }
+.compo-8db0b132 .feuillet summary:after { transition: none; } }
+@media (prefers-reduced-motion: reduce) { .compo-8db0b132, .compo-8db0b132 *, .compo-8db0b132 *::before, .compo-8db0b132 *::after { animation: none !important; transition: none !important; } }
+</style>
 </head>
 <body>
 <header class="site-header">
@@ -23,11 +53,15 @@
 </div>
 </header>
 <main>
-<section class="page-head"><div class="wrap"><h1>La carte de Chez Louise</h1><p class="lede">Les plats et les tarifs seront affichés ici dès qu’une source publique fiable sera disponible.</p></div></section>
+<section class="page-head"><div class="wrap"><h1>La carte de Chez Louise</h1><p class="lede">Les plats et les prix ne sont pas encore disponibles dans cette maquette. Demandez la carte du jour au restaurant avant de vous déplacer.</p></div></section>
+
+<section class="compo compo-8db0b132" id="a-demander">
+<div class="carnet"><div class="illustration" data-entre="ouvre"><img src="images/serviette.svg" alt="Une serviette en lin écru et quelques fleurs blanches" width="821" height="1280" loading="lazy"><div class="bord" aria-hidden="true"></div></div><div class="feuillet" data-entre="pose"><h2>À demander à table</h2><p>Choisissez ce qui compte pour vous. Chaque volet donne une question à poser avant de commander.</p><details><summary>Je préfère manger sans viande</summary><p>« Quels plats sont végétariens ? La sauce ou le bouillon contiennent-ils de la viande ou du poisson ? »</p></details><details><summary>J’ai une allergie</summary><p>« Puis-je consulter la liste des <dfn data-dit="Substances qui peuvent provoquer une réaction allergique.">allergènes</dfn> ? »</p><p>Indiquez l’aliment concerné et demandez si les ustensiles ou la cuisson sont partagés avec d’autres plats.</p></details><details><summary>Je veux connaître le prix du repas</summary><p>« Quel est le prix du plat avec son accompagnement ? La boisson et le dessert sont-ils compris ? »</p></details></div></div>
+</section>
 
 <section class="section"><div class="wrap">
-<div class="section-head"><h2>Avant de venir</h2></div>
-<div class="questions"><details><summary>Où trouver les plats et les prix ?</summary><p>La carte reste à compléter dans cette maquette, faute de données publiques vérifiables.</p></details><details><summary>Les horaires sont-ils affichés ?</summary><p>Les horaires restent à compléter. Vérifiez-les directement auprès du restaurant avant de vous déplacer.</p></details></div>
+<div class="section-head"><h2>Votre rendez-vous à Gentilly</h2></div>
+<div class="questions"><details><summary>Où se trouve Chez Louise ?</summary><p>Le restaurant se situe au 2 rue Lecocq, 94250 Gentilly. <a href="https://www.google.com/maps/dir/?api=1&amp;destination=2+rue+Lecocq+94250+Gentilly">Préparer votre itinéraire</a>.</p></details><details><summary>Que vérifier avant de venir ?</summary><p>Demandez si le restaurant assure le service qui vous intéresse et à quelle heure les dernières commandes sont prises.</p></details><details><summary>Comment refaire la pochette à couverts ?</summary><p>Une serviette carrée suffit. Retrouvez <a href="index.html#atelier">les quatre gestes du pliage</a> et essayez chaque étape à votre rythme.</p></details></div>
 </div></section>
 </main>
 <footer class="site-footer nuit"><div class="wrap">
