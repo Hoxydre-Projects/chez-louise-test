@@ -10,35 +10,6 @@
 <link rel="stylesheet" href="style.css">
 <script src="kit.js" defer></script>
 <link rel="stylesheet" href="biblio/bouton-volet.css">
-<style>
-.compo-2147d4e4 { background: #A7B49B; color: #263B30; overflow: clip; padding: 0; background-image: repeating-linear-gradient(90deg,#fff1 0 1px,transparent 1px 4px),linear-gradient(125deg,#D6DDCA,#A7B49B 60%,#8FA08A); }
-.compo-2147d4e4 .carnet { position: relative; display: grid; max-width: 86rem; margin: auto; align-items: center; padding: 2.5rem 6vw 3.5rem; isolation: isolate; view-timeline-name: --carte-ouverte; }
-.compo-2147d4e4 .illustration { width: 79%; height: 12rem; margin: 0 auto -2.7rem; position: relative; overflow: hidden; border-radius: 50% 50% 0 0 / 55% 55% 0 0; box-shadow: .8rem 1rem 2rem #263B3030; }
-.compo-2147d4e4 .illustration img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 55%; }
-.compo-2147d4e4 .bord { position: absolute; inset: .7rem; border: 1px solid #fff8e7aa; border-radius: inherit; pointer-events: none; }
-.compo-2147d4e4 .feuillet { position: relative; box-sizing: border-box; perspective: 1100px; filter: drop-shadow(.8rem 1.1rem 1rem #263B3035); }
-.compo-2147d4e4 .dessus, .compo-2147d4e4 .dedans { position: relative; box-sizing: border-box; padding: 1.7rem 1.3rem; background-color: #FBF3DF; background-image: linear-gradient(95deg,#9D77431C,transparent 14%,#ffffff40 70%,#9D774318),repeating-linear-gradient(22deg,#7d543007 0 1px,transparent 1px 3px); outline: 1px solid #862D3C55; outline-offset: -.55rem; }
-.compo-2147d4e4 .dessus { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .35rem; }
-.compo-2147d4e4 .motif { width: 5rem; color: #862D3C; }
-.compo-2147d4e4 .feuillet h2 { font: 800 clamp(2.75rem,11vw,5.3rem)/.98 var(--titre); color: #862D3C; letter-spacing: -.045em; margin: 0; text-align: center; }
-.compo-2147d4e4 .dedans { transform-origin: top; background-image: linear-gradient(180deg,#9D774340,transparent 20%,#ffffff55 75%,#9D77431C),repeating-linear-gradient(22deg,#7d543007 0 1px,transparent 1px 3px); border-top: 1px solid #a17c4d77; backface-visibility: hidden; }
-.compo-2147d4e4 .dedans p { font: 500 1.05rem/1.45 var(--corps); margin: 0; padding: .9rem .35rem; color: #263B30; }
-.compo-2147d4e4 .dedans p+p { border-top: 1px solid #862D3C44; }
-.compo-2147d4e4 .dedans span { font: 700 1.5rem/1.2 var(--titre); color: #862D3C; margin-right: .35rem; }
-.compo-2147d4e4 .dedans:after { content: ''; position: absolute; bottom: 0; right: 0; width: 2.4rem; aspect-ratio: 1; background: linear-gradient(135deg,transparent 48%,#d6c5a4 50%,#fff9e9 73%,#bba684 75%,#a7b49b 77%); pointer-events: none; }
-@supports(animation-timeline:view()) { @media(prefers-reduced-motion:no-preference) { .compo-2147d4e4 .dedans { animation-name: compo-2147d4e4-ouvrir-carte; animation-duration: 1s; animation-fill-mode: both; animation-timeline: --carte-ouverte; animation-range: entry 8% entry 58%; } } }
-@keyframes compo-2147d4e4-ouvrir-carte { from { transform: rotateX(78deg); } to { transform: rotateX(0); } }
-@media(min-width:52rem) { .compo-2147d4e4 .carnet { grid-template-columns: .9fr 1.1fr; padding: 5rem 6vw 6rem; }
-.compo-2147d4e4 .illustration { width: 110%; height: clamp(29rem,44vw,40rem); margin: 0 -10% 0 0; transform: rotate(-5deg); border-radius: 50% 50% 2% 2% / 38% 38% 2% 2%; }
-.compo-2147d4e4 .feuillet { transform: rotate(1.5deg); }
-.compo-2147d4e4 .dessus, .compo-2147d4e4 .dedans { padding: clamp(2rem,3.5vw,3.5rem) clamp(2rem,4vw,4rem); }
-.compo-2147d4e4 .motif { width: 7rem; }
-.compo-2147d4e4 .feuillet h2 { font-size: clamp(3rem,5vw,5.3rem); }
-.compo-2147d4e4 .dedans p { font-size: 1.18rem; padding: 1.25rem 0; }
-.compo-2147d4e4 .dedans span { font-size: clamp(1.65rem,2.4vw,2.25rem); } }
-@media (prefers-reduced-motion: reduce) { .compo-2147d4e4, .compo-2147d4e4 *, .compo-2147d4e4 *::before, .compo-2147d4e4 *::after { animation: none !important; transition: none !important; } }
-@supports not (animation-timeline: view()) { .compo-2147d4e4, .compo-2147d4e4 *, .compo-2147d4e4 *::before, .compo-2147d4e4 *::after { animation: none !important; transition: none !important; } }
-</style>
 </head>
 <body>
 <header class="site-header">
@@ -52,11 +23,7 @@
 </div>
 </header>
 <main>
-<section class="page-head"><div class="wrap"><h1>La carte de Chez Louise</h1><p class="lede">Plats : à compléter</p><p>Prix : à compléter</p></div></section>
-
-<section class="compo compo-2147d4e4" id="a-demander">
-<div class="carnet"><div class="illustration" data-entre="ouvre"><img src="images/serviette.svg" alt="Une serviette en lin écru et quelques fleurs blanches" width="821" height="1280" loading="lazy"><div class="bord" aria-hidden="true"></div></div><div class="feuillet" data-entre="pose"><div class="dessus"><svg class="motif" viewBox="0 0 180 105" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M87 98Q90 53 91 29M89 80Q62 61 41 53M90 67Q109 44 133 44M89 92Q116 80 129 67"></path><path d="M90 33C52 19 73 2 88 22C88 -4 112 3 98 23C122 11 121 40 97 32C111 52 82 57 90 33ZM43 54C9 57 18 34 35 45C22 22 50 22 44 43C61 25 73 49 48 50C73 63 47 77 43 54ZM132 45C110 31 128 18 136 35C137 11 157 24 144 38C166 27 170 51 145 46C159 65 129 65 132 45Z"></path><path d="M86 87Q60 89 56 69Q78 70 86 87M104 82Q108 62 129 67Q124 83 104 82"></path></svg><h2>À table</h2></div><div class="dedans"><p><span>Plats :</span> à compléter</p><p><span>Prix :</span> à compléter</p></div></div></div>
-</section>
+<section class="page-head"><div class="wrap"><h1>La carte de Chez Louise</h1><p class="lede">Aucun plat ni tarif public vérifié n’est disponible dans les sources consultées.</p><p>Plats : à compléter</p><p>Prix : à compléter</p></div></section>
 
 <section class="section"><div class="wrap">
 <div class="section-head"><h2>Avant de commander</h2></div>

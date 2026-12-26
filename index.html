@@ -12,112 +12,100 @@
 <link rel="stylesheet" href="biblio/bouton-volet.css">
 <script type="module" src="biblio/pose.js"></script>
 <style>
-.compo-c74a7a9b { position: relative; overflow: clip; background: #A7B49B; color: #263B30; padding: 0; }
-.compo-c74a7a9b .nappe { position: relative; isolation: isolate; background: repeating-linear-gradient(90deg,#ffffff09 0 1px,transparent 1px 4px),repeating-linear-gradient(0deg,#263B3008 0 1px,transparent 1px 3px),linear-gradient(117deg,#E1E3CC,#BBC7AC 51%,#8FA08A); }
-.compo-c74a7a9b .composition { box-sizing: border-box; position: relative; max-width: 110rem; margin: auto; padding: 2.7rem 1.3rem 3rem; isolation: isolate; }
-.compo-c74a7a9b .ombre-fenetre { position: absolute; inset: 0; z-index: -2; background: linear-gradient(119deg,transparent 15%,#364B3930 15.6% 18%,transparent 18.6% 69%,#364B3928 70% 76%,transparent 77%); pointer-events: none; }
-.compo-c74a7a9b .verre { position: absolute; right: -2.5rem; top: -2rem; width: min(53vw,28rem); aspect-ratio: .8; z-index: -1; overflow: hidden; border-radius: 50% 50% 5% 5% / 39% 39% 5% 5%; box-shadow: 1.6rem 1.6rem 3rem #263B3029; }
-.compo-c74a7a9b .verre img { width: 100%; height: 100%; object-fit: cover; display: block; }
-.compo-c74a7a9b .eclat { position: absolute; inset: 0; background: linear-gradient(120deg,transparent 37%,#fff9 48%,transparent 56%); opacity: .35; transition: opacity .35s,transform .5s; }
-.compo-c74a7a9b .verre.vif .eclat { opacity: .85; transform: translateX(12%); }
-.compo-c74a7a9b .papier { position: relative; max-width: 66rem; margin: auto; display: grid; transform: rotate(-2deg); filter: drop-shadow(12px 20px 13px #25362538); perspective: 1400px; }
-.compo-c74a7a9b .choix { position: absolute; width: 1px; height: 1px; clip-path: inset(50%); overflow: hidden; }
-.compo-c74a7a9b .couverture, .compo-c74a7a9b .feuille { box-sizing: border-box; background-color: #FBF3DF; background-image: repeating-linear-gradient(12deg,#7d543007 0 1px,transparent 1px 3px),linear-gradient(95deg,#fff9,transparent 72%,#9D774333); color: #862D3C; }
-.compo-c74a7a9b .couverture { position: relative; padding: .6rem; z-index: 2; box-shadow: inset 0 -1px #b79d71; }
-.compo-c74a7a9b .filet { border: 1px solid #862D3C88; outline: 1px solid #862D3C55; outline-offset: -5px; display: flex; flex-direction: column; align-items: center; padding: 1rem .9rem .85rem; text-align: center; box-sizing: border-box; }
-.compo-c74a7a9b .lieu-louise { font: 700 .85rem/1.3 var(--corps); letter-spacing: .07em; color: #263B30; background: transparent; }
-.compo-c74a7a9b .fleur { width: 4.1rem; margin: .35rem 0; }
-.compo-c74a7a9b .couverture h1 { font: 800 clamp(3.7rem,16vw,7rem)/.86 var(--titre); letter-spacing: -.06em; margin: 0; color: #862D3C; transform: rotate(-4deg); text-shadow: 1px 2px #fff8; }
-.compo-c74a7a9b .couverture h1 span { display: block; font-size: 1.12em; }
-.compo-c74a7a9b .adresse { font: 600 .97rem/1.4 var(--corps); margin: 1.15rem 0 .8rem; color: #263B30; }
-.compo-c74a7a9b .onglets { display: flex; width: 100%; max-width: 21rem; gap: .4rem; padding-top: .65rem; border-top: 1px solid #862D3C55; }
-.compo-c74a7a9b .onglets label { flex: 1; display: grid; place-items: center; border-radius: 2rem; min-height: 46px; cursor: pointer; touch-action: manipulation; font: 700 1.05rem var(--titre); border: 1px solid #862D3C; transition: background .25s,color .25s,transform .25s; }
-.compo-c74a7a9b .onglets label:hover { background: #eedbca; transform: translateY(-2px); }
-.compo-c74a7a9b .onglets label:active { transform: translateY(1px); }
-.compo-c74a7a9b #louise-carte:checked~.couverture label[for='louise-carte'], .compo-c74a7a9b #louise-venir:checked~.couverture label[for='louise-venir'] { background: #862D3C; color: #fff8e7; box-shadow: inset 0 2px 4px #49172255; }
-.compo-c74a7a9b #louise-carte:focus-visible~.couverture label[for='louise-carte'], .compo-c74a7a9b #louise-venir:focus-visible~.couverture label[for='louise-venir'] { outline: 3px solid #263B30; outline-offset: 3px; }
-.compo-c74a7a9b .interieur { position: relative; display: grid; perspective: 1200px; min-width: 0; }
-.compo-c74a7a9b .feuille { position: relative; grid-area: 1/1; display: grid; place-items: center; min-width: 0; padding: 1.2rem 1rem 1.6rem; background-image: linear-gradient(180deg,#9d77433b,transparent 18%,#fff6 87%,#ab885a22),repeating-linear-gradient(30deg,#7d543008 0 1px,transparent 1px 3px); transform-origin: top; backface-visibility: hidden; }
-.compo-c74a7a9b .feuille:after { content: ''; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(180deg,#432d17aa,#6a472c55 50%,#422a1511); opacity: .04; }
-.compo-c74a7a9b .contenu { text-align: center; display: flex; flex-direction: column; align-items: center; width: 100%; min-width: 0; }
-.compo-c74a7a9b .dessin { width: 4.3rem; margin-bottom: .35rem; }
-.compo-c74a7a9b .contenu h2 { font: 800 clamp(2rem,8vw,4.25rem)/1 var(--titre); letter-spacing: -.045em; color: #862D3C; margin: 0; }
-.compo-c74a7a9b .contenu p { color: #263B30; font: 500 1rem/1.4 var(--corps); max-width: 26ch; margin: .5rem auto .85rem; }
-.compo-c74a7a9b .contenu .btn { font-size: 1rem; min-height: 46px; box-sizing: border-box; max-width: 100%; white-space: normal; line-height: 1.3; padding: .75rem 1.15rem; text-align: center; justify-content: center; }
-.compo-c74a7a9b .contenu .btn:focus-visible { outline: 3px solid #263B30; outline-offset: 4px; }
-.compo-c74a7a9b .coin { position: absolute; bottom: 0; right: 0; width: 2.2rem; aspect-ratio: 1; background: linear-gradient(135deg,transparent 48%,#d6c5a4 50%,#fff9e9 73%,#bba684 75%,#a7b49b 77%); pointer-events: none; }
-.compo-c74a7a9b #louise-carte:checked~.interieur .acces-louise, .compo-c74a7a9b #louise-venir:checked~.interieur .menu-louise { visibility: hidden; pointer-events: none; }
-.compo-c74a7a9b #louise-carte:checked~.interieur .menu-louise, .compo-c74a7a9b #louise-venir:checked~.interieur .acces-louise { z-index: 1; animation: compo-c74a7a9b-deplier-louise .72s cubic-bezier(.18,.7,.22,1) both; }
-.compo-c74a7a9b #louise-carte:checked~.interieur .menu-louise:after, .compo-c74a7a9b #louise-venir:checked~.interieur .acces-louise:after { animation: compo-c74a7a9b-ombre-louise .72s ease-out both; }
-@keyframes compo-c74a7a9b-deplier-louise { from { transform: rotateX(88deg); } 65% { transform: rotateX(-3deg); } to { transform: rotateX(0); } }
-@keyframes compo-c74a7a9b-ombre-louise { from { opacity: .94; } 55% { opacity: .38; } to { opacity: .04; } }
-.compo-c74a7a9b .couture { position: absolute; left: 0; bottom: 1rem; width: 100%; border-top: 2px dashed #263B3044; }
-@media(min-width:52rem) { .compo-c74a7a9b .composition { display: grid; align-items: center; min-height: clamp(36rem,83svh,54rem); padding: 4.3rem 17% 4.3rem 7%; }
-.compo-c74a7a9b .papier { grid-template-columns: 1.06fr .94fr; width: 100%; margin-left: 0; transform: rotate(-3deg); }
-.compo-c74a7a9b .couverture { padding: 1rem; box-shadow: inset -1px 0 #b79d71; }
-.compo-c74a7a9b .filet { min-height: clamp(27rem,58svh,37rem); justify-content: space-between; padding: 1.5rem 1rem; }
-.compo-c74a7a9b .lieu-louise { font-size: 1rem; }
-.compo-c74a7a9b .fleur { width: clamp(5rem,7vw,8rem); }
-.compo-c74a7a9b .couverture h1 { font-size: clamp(4.5rem,8.6vw,8.3rem); }
-.compo-c74a7a9b .adresse { font-size: 1.05rem; }
-.compo-c74a7a9b .feuille { padding: 2rem 1.4rem; transform-origin: left; background-image: linear-gradient(90deg,#99724140,transparent 15%,#fff9 70%,#a07b4820),repeating-linear-gradient(30deg,#7d543008 0 1px,transparent 1px 3px); }
-.compo-c74a7a9b .feuille:after { background: linear-gradient(90deg,#432d17aa,#6a472c55 50%,#422a1511); }
-.compo-c74a7a9b #louise-carte:checked~.interieur .menu-louise, .compo-c74a7a9b #louise-venir:checked~.interieur .acces-louise { animation-name: compo-c74a7a9b-deplier-lateral; }
-.compo-c74a7a9b .dessin { width: clamp(7rem,12vw,11rem); margin-bottom: 1.5rem; }
-.compo-c74a7a9b .contenu h2 { font-size: clamp(2.5rem,4.6vw,5rem); }
-.compo-c74a7a9b .contenu p { font-size: 1.12rem; margin: 1rem auto 1.65rem; }
-.compo-c74a7a9b .verre { right: 0; top: 4%; width: 30%; max-width: 32rem; transform: rotate(8deg); }
-.compo-c74a7a9b .coin { width: 3.5rem; }
-.compo-c74a7a9b .couture { bottom: 1.5rem; } }
-@keyframes compo-c74a7a9b-deplier-lateral { from { transform: rotateY(-88deg); } 65% { transform: rotateY(3deg); } to { transform: rotateY(0); } }
-@media(min-width:90rem) { .compo-c74a7a9b .composition { padding-left: 10%; padding-right: 19%; } }
-@media(prefers-reduced-motion:reduce) { .compo-c74a7a9b .feuille, .compo-c74a7a9b .feuille:after, .compo-c74a7a9b .onglets label, .compo-c74a7a9b .eclat { animation: none!important; transition: none!important; } }
-@media (prefers-reduced-motion: reduce) { .compo-c74a7a9b, .compo-c74a7a9b *, .compo-c74a7a9b *::before, .compo-c74a7a9b *::after { animation: none !important; transition: none !important; } }
-.compo-2c0a71fa { background: #263B30; color: #FBF3DF; overflow: clip; padding: 0; position: relative; view-timeline-name: --dressage; view-timeline-axis: block; }
-.compo-2c0a71fa .service { box-sizing: border-box; max-width: 92rem; width: 100%; margin: auto; min-height: min(78svh,53rem); display: grid; align-content: center; gap: 1.55rem; padding: 1.8rem 6vw; background: radial-gradient(ellipse at 75% 38%,#52655355,transparent 66%); }
-.compo-2c0a71fa .legende { position: relative; z-index: 2; }
-.compo-2c0a71fa .legende h2 { font: 800 clamp(3rem,11vw,6.5rem)/.94 var(--titre); letter-spacing: -.045em; color: #FBF3DF; margin: 0 0 1.15rem; }
-.compo-2c0a71fa .legende p { font: 500 clamp(.96rem,1.45vw,1.2rem)/1.4 var(--corps); color: #FBF3DF; margin: .45rem 0; max-width: 35ch; }
-.compo-2c0a71fa .legende p:last-child { color: #E1E3CC; }
-.compo-2c0a71fa .place { position: relative; width: min(100%,42svh,36rem); aspect-ratio: 1.22; margin: auto; transform: rotate(3deg); }
-.compo-2c0a71fa .porcelaine { position: absolute; inset: 4% 13%; border-radius: 50%; display: grid; place-items: center; background: radial-gradient(ellipse,#F0EBD8 47%,#DAD5BF 52%,#FFFDF2 59%,#F2ECD8 67%,#B4B5A3 71%); box-shadow: 1rem 1.6rem 2rem #0B201D80,inset 2px 3px 4px #fff9; }
-.compo-2c0a71fa .lisere { width: 91%; aspect-ratio: 1; border: 2px solid #862D3C99; border-radius: 50%; outline: 1px solid #862D3C66; outline-offset: -5px; display: grid; place-items: center; color: #862D3C; }
-.compo-2c0a71fa .lisere svg { width: 47%; }
-.compo-2c0a71fa .linge { position: absolute; inset: 18.5% 24%; filter: drop-shadow(.25rem .35rem .4rem #263B3045); }
-.compo-2c0a71fa .medaillon { width: 100%; height: 100%; border-radius: 50%; overflow: hidden; transform: rotate(-9deg); box-shadow: 0 0 0 3px #fff8e7; }
-.compo-2c0a71fa .medaillon img { width: 100%; height: 100%; display: block; object-fit: cover; object-position: 53% 56%; }
-.compo-2c0a71fa .ustensile { position: absolute; top: 12%; height: 79%; width: 9%; filter: drop-shadow(5px 7px 3px #0B201D88); }
-.compo-2c0a71fa .ustensile svg { width: 100%; height: 100%; }
-.compo-2c0a71fa .gauche { left: 0; }
-.compo-2c0a71fa .droite { right: 0; }
-@media(min-width:52rem) { .compo-2c0a71fa .service { grid-template-columns: 1fr 1.16fr; align-items: center; gap: 3vw; padding: 3rem 5vw; }
-.compo-2c0a71fa .place { width: min(100%,69svh,46rem); }
-.compo-2c0a71fa .legende h2 { font-size: clamp(3.7rem,6.2vw,6.5rem); margin-bottom: 2rem; }
-.compo-2c0a71fa .legende p { margin: .85rem 0; } }
-@media(max-height:650px) and (max-width:51.99rem) { .compo-2c0a71fa .service { gap: .4rem; padding-block: .8rem; }
-.compo-2c0a71fa .legende h2 { font-size: 2.45rem; margin-bottom: .6rem; }
-.compo-2c0a71fa .place { width: min(77%,34svh); }
-.compo-2c0a71fa .legende p { font-size: .9rem; margin: .25rem 0; } }
-@supports(animation-timeline:view()) { @media(prefers-reduced-motion:no-preference) and (min-height:540px) { .compo-2c0a71fa { min-height: 280svh; }
-.compo-2c0a71fa>[data-epingle] { position: sticky; top: clamp(4rem,12svh,7rem); min-height: 78svh; display: grid; align-items: center; }
-.compo-2c0a71fa .service [data-etape] { animation-duration: 1s; animation-fill-mode: both; animation-timing-function: cubic-bezier(.2,.65,.3,1); animation-timeline: --dressage; }
-.compo-2c0a71fa .place .porcelaine { animation-name: compo-2c0a71fa-poser-assiette; }
-.compo-2c0a71fa .place .gauche { animation-name: compo-2c0a71fa-poser-fourchette; }
-.compo-2c0a71fa .place .droite { animation-name: compo-2c0a71fa-poser-couteau; }
-.compo-2c0a71fa .place .linge { animation-name: compo-2c0a71fa-poser-lin; }
-.compo-2c0a71fa .legende p[data-etape] { animation-name: compo-2c0a71fa-dire-geste; }
-.compo-2c0a71fa .service [data-etape='1'] { animation-range: contain 3% contain 21%; }
-.compo-2c0a71fa .service [data-etape='2'] { animation-range: contain 26% contain 44%; }
-.compo-2c0a71fa .service [data-etape='3'] { animation-range: contain 49% contain 67%; }
-.compo-2c0a71fa .service [data-etape='4'] { animation-range: contain 72% contain 90%; } } }
-@keyframes compo-2c0a71fa-poser-assiette { from { opacity: 0; transform: translateY(-22%) scale(1.16) rotate(-9deg); } to { opacity: 1; transform: translateY(0) scale(1) rotate(0); } }
-@keyframes compo-2c0a71fa-poser-fourchette { from { opacity: 0; transform: translate(-160%,-15%) rotate(-12deg); } to { opacity: 1; transform: translate(0) rotate(0); } }
-@keyframes compo-2c0a71fa-poser-couteau { from { opacity: 0; transform: translate(160%,-15%) rotate(12deg); } to { opacity: 1; transform: translate(0) rotate(0); } }
-@keyframes compo-2c0a71fa-poser-lin { from { opacity: 0; transform: translateY(-33%) rotate(14deg) scale(1.09); } to { opacity: 1; transform: translateY(0) rotate(0) scale(1); } }
-@keyframes compo-2c0a71fa-dire-geste { from { opacity: 0; transform: translateY(.65rem); } to { opacity: 1; transform: translateY(0); } }
-@media(prefers-reduced-motion:reduce) { .compo-2c0a71fa .service [data-etape] { animation: none!important; opacity: 1!important; transform: none!important; } }
-@media (prefers-reduced-motion: reduce) { .compo-2c0a71fa, .compo-2c0a71fa *, .compo-2c0a71fa *::before, .compo-2c0a71fa *::after { animation: none !important; transition: none !important; } }
-@supports not (animation-timeline: view()) { .compo-2c0a71fa, .compo-2c0a71fa *, .compo-2c0a71fa *::before, .compo-2c0a71fa *::after { animation: none !important; transition: none !important; } }
+.compo-bbe97280 { position: relative; overflow: clip; background: #A7B49B; color: #263B30; padding: 0; }
+.compo-bbe97280 .nappe { position: relative; isolation: isolate; background: repeating-linear-gradient(90deg,#ffffff09 0 1px,transparent 1px 4px),linear-gradient(117deg,#E1E3CC,#BBC7AC 51%,#8FA08A); }
+.compo-bbe97280 .composition { box-sizing: border-box; position: relative; max-width: 110rem; margin: auto; padding: 2.7rem 1.3rem 3rem; isolation: isolate; }
+.compo-bbe97280 .ombre-fenetre { position: absolute; inset: 0; z-index: -2; background: linear-gradient(119deg,transparent 15%,#364B3930 15.6% 18%,transparent 18.6% 69%,#364B3928 70% 76%,transparent 77%); pointer-events: none; }
+.compo-bbe97280 .verre { position: absolute; right: -2.5rem; top: -2rem; width: min(53vw,28rem); aspect-ratio: .8; z-index: -1; overflow: hidden; border-radius: 50% 50% 5% 5% / 39% 39% 5% 5%; box-shadow: 1.6rem 1.6rem 3rem #263B3029; }
+.compo-bbe97280 .verre img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.compo-bbe97280 .eclat { position: absolute; inset: 0; background: linear-gradient(120deg,transparent 37%,#fff9 48%,transparent 56%); opacity: .35; }
+.compo-bbe97280 .verre.vif .eclat { opacity: .85; transform: translateX(12%); }
+.compo-bbe97280 .papier { position: relative; max-width: 66rem; margin: auto; display: grid; transform: rotate(-2deg); filter: drop-shadow(12px 20px 13px #25362538); perspective: 1400px; }
+.compo-bbe97280 .choix { position: absolute; width: 1px; height: 1px; clip-path: inset(50%); overflow: hidden; }
+.compo-bbe97280 .couverture, .compo-bbe97280 .feuille { box-sizing: border-box; background-color: #FBF3DF; background-image: repeating-linear-gradient(12deg,#7d543007 0 1px,transparent 1px 3px),linear-gradient(95deg,#fff9,transparent 72%,#9D774333); color: #862D3C; }
+.compo-bbe97280 .couverture { position: relative; padding: .6rem; z-index: 2; }
+.compo-bbe97280 .filet { border: 1px solid #862D3C88; outline: 1px solid #862D3C55; outline-offset: -5px; display: flex; flex-direction: column; align-items: center; padding: 1rem .9rem .85rem; text-align: center; box-sizing: border-box; }
+.compo-bbe97280 .lieu-louise { font: 700 .85rem/1.3 var(--corps); letter-spacing: .07em; color: #263B30; }
+.compo-bbe97280 .fleur { width: 4.1rem; margin: .35rem 0; }
+.compo-bbe97280 .couverture h1 { font: 800 clamp(3.7rem,16vw,7rem)/.86 var(--titre); letter-spacing: -.06em; margin: 0; color: #862D3C; transform: rotate(-4deg); }
+.compo-bbe97280 .couverture h1 span { display: block; font-size: 1.12em; }
+.compo-bbe97280 .adresse { font: 600 .97rem/1.4 var(--corps); margin: 1.15rem 0 .8rem; color: #263B30; }
+.compo-bbe97280 .onglets { display: flex; width: 100%; max-width: 21rem; gap: .4rem; padding-top: .65rem; border-top: 1px solid #862D3C55; }
+.compo-bbe97280 .onglets label { flex: 1; display: grid; place-items: center; border-radius: 2rem; min-height: 46px; cursor: pointer; touch-action: manipulation; font: 700 1.05rem var(--titre); border: 1px solid #862D3C; transition: background .25s,color .25s,transform .25s; }
+.compo-bbe97280 .onglets label:hover { background: #eedbca; transform: translateY(-2px); }
+.compo-bbe97280 #louise-carte:checked~.couverture label[for='louise-carte'], .compo-bbe97280 #louise-venir:checked~.couverture label[for='louise-venir'] { background: #862D3C; color: #fff8e7; box-shadow: inset 0 2px 4px #49172255; }
+.compo-bbe97280 .choix:focus-visible~.couverture { outline: 3px solid #263B30; outline-offset: 5px; }
+.compo-bbe97280 .interieur { position: relative; display: grid; perspective: 1200px; min-width: 0; }
+.compo-bbe97280 .feuille { position: relative; grid-area: 1/1; display: grid; place-items: center; min-width: 0; padding: 1.2rem 1rem 1.6rem; transform-origin: top; backface-visibility: hidden; box-shadow: inset 0 0 0 transparent; }
+.compo-bbe97280 .feuille:after { content: ''; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(180deg,#432d17aa,#6a472c55 50%,#422a1511); opacity: .04; }
+.compo-bbe97280 .contenu { text-align: center; display: flex; flex-direction: column; align-items: center; width: 100%; min-width: 0; }
+.compo-bbe97280 .dessin { width: 4.3rem; margin-bottom: .35rem; }
+.compo-bbe97280 .contenu h2 { font: 800 clamp(2rem,8vw,4.25rem)/1 var(--titre); letter-spacing: -.045em; color: #862D3C; margin: 0; }
+.compo-bbe97280 .contenu p { color: #263B30; font: 500 1rem/1.4 var(--corps); max-width: 26ch; margin: .5rem auto .85rem; }
+.compo-bbe97280 .contenu .btn { font-size: 1rem; min-height: 46px; box-sizing: border-box; max-width: 100%; padding: .75rem 1.15rem; text-align: center; }
+.compo-bbe97280 .coin { position: absolute; bottom: 0; right: 0; width: 2.2rem; aspect-ratio: 1; background: linear-gradient(135deg,transparent 48%,#d6c5a4 50%,#fff9e9 73%,#bba684 75%,#a7b49b 77%); pointer-events: none; }
+.compo-bbe97280 #louise-carte:checked~.interieur .acces-louise, .compo-bbe97280 #louise-venir:checked~.interieur .menu-louise { visibility: hidden; pointer-events: none; }
+.compo-bbe97280 #louise-carte:checked~.interieur .menu-louise, .compo-bbe97280 #louise-venir:checked~.interieur .acces-louise { z-index: 1; animation: compo-bbe97280-deplier .75s cubic-bezier(.18,.7,.22,1) both; }
+.compo-bbe97280 #louise-carte:checked~.interieur .menu-louise:after, .compo-bbe97280 #louise-venir:checked~.interieur .acces-louise:after { animation: compo-bbe97280-ombre .75s ease-out both; }
+@keyframes compo-bbe97280-deplier { from { transform: rotateX(88deg); box-shadow: 0 -1rem 1rem #432d1780; } 65% { transform: rotateX(-3deg); box-shadow: 0 .4rem 1rem #432d1740; } to { transform: rotateX(0); box-shadow: 0 0 0 transparent; } }
+@keyframes compo-bbe97280-ombre { from { opacity: .94; } 55% { opacity: .38; } to { opacity: .04; } }
+.compo-bbe97280 .couture { position: absolute; left: 0; bottom: 1rem; width: 100%; border-top: 2px dashed #263B3044; }
+@media(min-width:52rem) { .compo-bbe97280 .composition { display: grid; align-items: center; min-height: clamp(36rem,83svh,54rem); padding: 4.3rem 17% 4.3rem 7%; }
+.compo-bbe97280 .papier { grid-template-columns: 1.06fr .94fr; width: 100%; margin-left: 0; transform: rotate(-3deg); }
+.compo-bbe97280 .couverture { padding: 1rem; }
+.compo-bbe97280 .filet { min-height: clamp(27rem,58svh,37rem); justify-content: space-between; padding: 1.5rem 1rem; }
+.compo-bbe97280 .lieu-louise { font-size: 1rem; }
+.compo-bbe97280 .fleur { width: clamp(5rem,7vw,8rem); }
+.compo-bbe97280 .couverture h1 { font-size: clamp(4.5rem,8.6vw,8.3rem); }
+.compo-bbe97280 .adresse { font-size: 1.05rem; }
+.compo-bbe97280 .feuille { padding: 2rem 1.4rem; transform-origin: left; }
+.compo-bbe97280 .dessin { width: clamp(7rem,12vw,11rem); margin-bottom: 1.5rem; }
+.compo-bbe97280 .contenu h2 { font-size: clamp(2.5rem,4.6vw,5rem); }
+.compo-bbe97280 .contenu p { font-size: 1.12rem; margin: 1rem auto 1.65rem; }
+.compo-bbe97280 .verre { right: 0; top: 4%; width: 30%; max-width: 32rem; transform: rotate(8deg); }
+.compo-bbe97280 .coin { width: 3.5rem; }
+.compo-bbe97280 .couture { bottom: 1.5rem; } }
+@media(prefers-reduced-motion:reduce) { .compo-bbe97280 .feuille, .compo-bbe97280 .feuille:after, .compo-bbe97280 .onglets label, .compo-bbe97280 .eclat { animation: none!important; transition: none!important; } }
+@media (prefers-reduced-motion: reduce) { .compo-bbe97280, .compo-bbe97280 *, .compo-bbe97280 *::before, .compo-bbe97280 *::after { animation: none !important; transition: none !important; } }
+.compo-c58be91e { background: #263B30; color: #FBF3DF; overflow: clip; padding: 0; position: relative; view-timeline-name: --dressage; view-timeline-axis: block; }
+.compo-c58be91e .service { box-sizing: border-box; max-width: 92rem; width: 100%; margin: auto; min-height: min(78svh,53rem); display: grid; align-content: center; gap: 1.55rem; padding: 1.8rem 6vw; background: radial-gradient(ellipse at 75% 38%,#52655355,transparent 66%); }
+.compo-c58be91e .legende { position: relative; z-index: 2; }
+.compo-c58be91e .legende h2 { font: 800 clamp(3rem,11vw,6.5rem)/.94 var(--titre); letter-spacing: -.045em; color: #FBF3DF; margin: 0 0 1.15rem; }
+.compo-c58be91e .legende p { font: 500 clamp(.96rem,1.45vw,1.2rem)/1.4 var(--corps); color: #FBF3DF; margin: .45rem 0; max-width: 35ch; }
+.compo-c58be91e .place { position: relative; width: min(100%,42svh,36rem); aspect-ratio: 1.22; margin: auto; transform: rotate(3deg); }
+.compo-c58be91e .porcelaine { position: absolute; inset: 4% 13%; border-radius: 50%; background: radial-gradient(ellipse,#F0EBD8 47%,#DAD5BF 52%,#FFFDF2 59%,#F2ECD8 67%,#B4B5A3 71%); box-shadow: 1rem 1.6rem 2rem #0B201D80,inset 2px 3px 4px #fff9; }
+.compo-c58be91e .lisere { position: absolute; inset: 9%; border: 2px solid #862D3C99; border-radius: 50%; }
+.compo-c58be91e .ustensile { position: absolute; top: 12%; height: 79%; width: 9%; filter: drop-shadow(5px 7px 3px #0B201D88); }
+.compo-c58be91e .ustensile svg { width: 100%; height: 100%; }
+.compo-c58be91e .gauche { left: 0; }
+.compo-c58be91e .droite { right: 0; }
+.compo-c58be91e .linge { position: absolute; inset: 18.5% 24%; filter: drop-shadow(.25rem .35rem .4rem #263B3045); }
+.compo-c58be91e .medaillon { width: 100%; height: 100%; border-radius: 50%; overflow: hidden; transform: rotate(-9deg); box-shadow: 0 0 0 3px #fff8e7; }
+.compo-c58be91e .medaillon img { width: 100%; height: 100%; display: block; object-fit: cover; object-position: 53% 56%; }
+@media(min-width:52rem) { .compo-c58be91e .service { grid-template-columns: 1fr 1.16fr; align-items: center; gap: 3vw; padding: 3rem 5vw; }
+.compo-c58be91e .place { width: min(100%,69svh,46rem); }
+.compo-c58be91e .legende h2 { font-size: clamp(3.7rem,6.2vw,6.5rem); margin-bottom: 2rem; }
+.compo-c58be91e .legende p { margin: .85rem 0; } }
+@supports(animation-timeline:view()) { @media(prefers-reduced-motion:no-preference) and (min-height:540px) { .compo-c58be91e { min-height: 280svh; }
+.compo-c58be91e>[data-epingle] { position: sticky; top: clamp(4rem,12svh,7rem); min-height: 78svh; display: grid; align-items: center; }
+.compo-c58be91e .service [data-etape] { animation-duration: 1s; animation-fill-mode: both; animation-timing-function: cubic-bezier(.2,.65,.3,1); animation-timeline: --dressage; }
+.compo-c58be91e .place .porcelaine { animation-name: compo-c58be91e-poser-assiette; }
+.compo-c58be91e .place .gauche { animation-name: compo-c58be91e-poser-fourchette; }
+.compo-c58be91e .place .droite { animation-name: compo-c58be91e-poser-couteau; }
+.compo-c58be91e .place .linge { animation-name: compo-c58be91e-poser-lin; }
+.compo-c58be91e .legende p[data-etape] { animation-name: compo-c58be91e-dire-geste; }
+.compo-c58be91e .service [data-etape='1'] { animation-range: contain 3% contain 21%; }
+.compo-c58be91e .service [data-etape='2'] { animation-range: contain 26% contain 44%; }
+.compo-c58be91e .service [data-etape='3'] { animation-range: contain 49% contain 67%; }
+.compo-c58be91e .service [data-etape='4'] { animation-range: contain 72% contain 90%; } } }
+@keyframes compo-c58be91e-poser-assiette { from { opacity: 0; transform: translateY(-22%) scale(1.16) rotate(-9deg); } to { opacity: 1; transform: translateY(0) scale(1) rotate(0); } }
+@keyframes compo-c58be91e-poser-fourchette { from { opacity: 0; transform: translate(-160%,-15%) rotate(-12deg); } to { opacity: 1; transform: translate(0) rotate(0); } }
+@keyframes compo-c58be91e-poser-couteau { from { opacity: 0; transform: translate(160%,-15%) rotate(12deg); } to { opacity: 1; transform: translate(0) rotate(0); } }
+@keyframes compo-c58be91e-poser-lin { from { opacity: 0; transform: translateY(-33%) rotate(14deg) scale(1.09); } to { opacity: 1; transform: translateY(0) rotate(0) scale(1); } }
+@keyframes compo-c58be91e-dire-geste { from { opacity: 0; transform: translateY(.65rem); } to { opacity: 1; transform: translateY(0); } }
+@media(prefers-reduced-motion:reduce) { .compo-c58be91e .service [data-etape] { animation: none!important; opacity: 1!important; transform: none!important; } }
+@media (prefers-reduced-motion: reduce) { .compo-c58be91e, .compo-c58be91e *, .compo-c58be91e *::before, .compo-c58be91e *::after { animation: none !important; transition: none !important; } }
+@supports not (animation-timeline: view()) { .compo-c58be91e, .compo-c58be91e *, .compo-c58be91e *::before, .compo-c58be91e *::after { animation: none !important; transition: none !important; } }
 .compo-31f1eb9b { background: #FBF3DF; color: #263B30; overflow: clip; }
 .compo-31f1eb9b .billet { max-width: 74rem; margin: auto; padding: 4rem 7vw 5rem; display: grid; align-items: center; gap: 2rem; }
 .compo-31f1eb9b .numero-rue { width: min(52vw,15rem); margin: auto; aspect-ratio: 1/.98; background: #862D3C; color: #FBF3DF; border-radius: 50% 50% 4% 4% / 52% 52% 4% 4%; padding: .65rem; transform: rotate(-5deg); box-shadow: .4rem .5rem 0 #D6DDCA; }
@@ -241,12 +229,12 @@
 </div>
 </header>
 <main>
-<section class="compo compo-c74a7a9b" id="a-table">
-<div class="nappe"><div class="composition"><div class="ombre-fenetre" aria-hidden="true"></div><div class="verre" data-geste="suit"><img src="images/verre.svg" alt="Un verre et son reflet sur une table claire" width="855" height="1280"><span class="eclat"></span></div><div class="papier" role="radiogroup" aria-label="Choisir un volet"><input class="choix" type="radio" name="depliant" id="louise-carte" aria-controls="volet-carte" checked=""><input class="choix" type="radio" name="depliant" id="louise-venir" aria-controls="volet-venir"><div class="couverture" data-entre="pose"><div class="filet"><div class="lieu-louise">Restaurant à Gentilly</div><svg class="fleur" viewBox="0 0 180 105" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M87 98Q90 53 91 29M89 80Q62 61 41 53M90 67Q109 44 133 44M89 92Q116 80 129 67"></path><path d="M90 33C52 19 73 2 88 22C88 -4 112 3 98 23C122 11 121 40 97 32C111 52 82 57 90 33ZM43 54C9 57 18 34 35 45C22 22 50 22 44 43C61 25 73 49 48 50C73 63 47 77 43 54ZM132 45C110 31 128 18 136 35C137 11 157 24 144 38C166 27 170 51 145 46C159 65 129 65 132 45Z"></path><path d="M86 87Q60 89 56 69Q78 70 86 87M104 82Q108 62 129 67Q124 83 104 82"></path></svg><h1>Chez<span>Louise</span></h1><div class="adresse">2 rue Lecocq · Gentilly</div><div class="onglets"><label for="louise-carte">La carte</label><label for="louise-venir">Venir</label></div></div></div><div class="interieur"><div class="feuille menu-louise" id="volet-carte"><div class="contenu"><svg viewBox="0 0 150 115" class="dessin" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><ellipse cx="75" cy="56" rx="44" ry="45"></ellipse><ellipse cx="75" cy="56" rx="33" ry="34"></ellipse><path d="M11 10L10 34Q10 41 16 43L14 98Q16 104 19 98L18 43Q24 41 24 34L23 10M15 10V34M19 10V34M136 99V12Q123 22 125 51L132 53L130 99Q133 103 136 99Z"></path><path d="M60 65Q77 64 87 43M73 58Q60 52 63 42Q76 44 73 58M79 53Q90 57 94 46Q84 43 79 53"></path></svg><h2>À table</h2><p>Plats et prix : à compléter</p><a class="btn" href="carte.html">Voir les informations disponibles</a></div><div class="coin" aria-hidden="true"></div></div><div class="feuille acces-louise" id="volet-venir"><div class="contenu"><svg class="dessin" viewBox="0 0 150 115" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 102H132M29 102V36Q29 10 75 10Q121 10 121 36V102M43 102V57H107V102M75 57V102M28 35H122L133 53Q129 67 110 53Q99 67 87 53Q75 67 63 53Q51 67 40 53Q23 67 17 53ZM52 35L40 53M67 35L63 53M83 35L87 53M98 35L110 53M66 81H70M80 81H84"></path></svg><h2>2 rue Lecocq</h2><p>94250 Gentilly<br>Horaires : à compléter</p><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=2+rue+Lecocq+94250+Gentilly">Ouvrir le plan</a></div><div class="coin" aria-hidden="true"></div></div></div></div><div class="couture" aria-hidden="true"></div></div></div>
+<section class="compo compo-bbe97280" id="a-table">
+<div class="nappe"><div class="composition"><div class="ombre-fenetre" aria-hidden="true"></div><div class="verre" data-geste="suit"><img src="images/verre.svg" alt="Un verre et son reflet sur une table claire" width="855" height="1280"><span class="eclat"></span></div><div class="papier" role="radiogroup" aria-label="Choisir un volet"><input class="choix" type="radio" name="depliant" id="louise-carte" aria-controls="volet-carte" checked=""><input class="choix" type="radio" name="depliant" id="louise-venir" aria-controls="volet-venir"><div class="couverture"><div class="filet"><div class="lieu-louise">Restaurant à Gentilly</div><svg class="fleur" viewBox="0 0 180 105" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M87 98Q90 53 91 29M89 80Q62 61 41 53M90 67Q109 44 133 44M89 92Q116 80 129 67"></path><path d="M90 33C52 19 73 2 88 22C88 -4 112 3 98 23C122 11 121 40 97 32C111 52 82 57 90 33ZM43 54C9 57 18 34 35 45C22 22 50 22 44 43C61 25 73 49 48 50C73 63 47 77 43 54ZM132 45C110 31 128 18 136 35C137 11 157 24 144 38C166 27 170 51 145 46C159 65 129 65 132 45Z"></path></svg><h1>Chez<span>Louise</span></h1><div class="adresse">2 rue Lecocq · Gentilly</div><div class="onglets"><label for="louise-carte">La carte</label><label for="louise-venir">Venir</label></div></div></div><div class="interieur"><div class="feuille menu-louise" id="volet-carte"><div class="contenu"><svg class="dessin" viewBox="0 0 150 115" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><ellipse cx="75" cy="56" rx="44" ry="45"></ellipse><ellipse cx="75" cy="56" rx="33" ry="34"></ellipse><path d="M11 10L10 34Q10 41 16 43L14 98Q16 104 19 98L18 43Q24 41 24 34L23 10M15 10V34M19 10V34M136 99V12Q123 22 125 51L132 53L130 99Q133 103 136 99Z"></path></svg><h2>À table</h2><p>La carte et les prix restent à compléter.</p><a class="btn" href="carte.html">Voir la carte et les prix</a></div><div class="coin" aria-hidden="true"></div></div><div class="feuille acces-louise" id="volet-venir"><div class="contenu"><svg class="dessin" viewBox="0 0 150 115" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 102H132M29 102V36Q29 10 75 10Q121 10 121 36V102M43 102V57H107V102M75 57V102M28 35H122L133 53Q129 67 110 53Q99 67 87 53Q75 67 63 53Q51 67 40 53Q23 67 17 53Z"></path></svg><h2>2 rue Lecocq</h2><p>94250 Gentilly<br>Horaires : à compléter</p><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=2+rue+Lecocq+94250+Gentilly">Ouvrir le plan</a></div><div class="coin" aria-hidden="true"></div></div></div></div><div class="couture" aria-hidden="true"></div></div></div>
 </section>
 
-<section class="compo compo-2c0a71fa" id="le-couvert">
-<div data-epingle=""><div class="service"><div class="legende"><h2>Une place<br>pour vous</h2><p data-etape="1">L’assiette au centre.</p><p data-etape="2">La fourchette à gauche.</p><p data-etape="3">Le couteau à droite, lame vers l’assiette.</p><p data-etape="4">La serviette fleurie sur l’assiette.</p></div><div class="place" aria-hidden="true"><div class="porcelaine" data-etape="1"><div class="lisere"><svg viewBox="0 0 180 180" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M38 106Q79 120 94 64Q108 17 123 46Q132 60 103 68Q74 78 78 105Q83 137 126 110M64 92Q57 78 43 83Q49 99 64 92M107 100Q115 81 132 87Q126 105 107 100"></path><path d="M69 130Q87 135 102 130"></path></svg></div></div><div class="ustensile gauche" data-etape="2"><svg viewBox="0 0 50 320" fill="none"><path d="M6 6L5 68Q5 83 18 91L17 135L11 299Q11 314 25 315Q39 314 39 299L33 135L32 91Q45 83 45 68L44 6L40 6L37 66L31 66L29 6L25 6L23 66L17 66L15 6L11 6L10 66L8 66Z" fill="#C3C6B9" stroke="#FDF8E9" stroke-width="1.2"></path><path d="M10 76Q15 84 23 88L20 172L17 300Q18 308 25 309M29 100L33 299" stroke="#FFFBEF" stroke-width="3"></path><path d="M39 76L28 88L30 154L35 301" stroke="#69776E" stroke-width="2"></path></svg></div><div class="ustensile droite" data-etape="3"><svg viewBox="0 0 50 320" fill="none"><path d="M36 6Q6 18 7 103L8 153Q10 166 22 170L14 298Q13 314 29 315Q43 315 42 298L36 165Z" fill="#D4D5C8" stroke="#FDF8E9" stroke-width="1.2"></path><path d="M31 18Q12 44 13 111L14 150Q14 160 25 162M24 181L20 300Q20 308 28 309" stroke="#FFFDF4" stroke-width="3"></path><path d="M33 16L32 165L37 301" stroke="#788279" stroke-width="2.4"></path></svg></div><div class="linge" data-etape="4"><div class="medaillon"><img src="images/serviette.svg" alt="Serviette en lin écru ornée de petites fleurs blanches" width="821" height="1280" loading="lazy"></div></div></div></div></div>
+<section class="compo compo-c58be91e" id="le-couvert">
+<div data-epingle=""><div class="service"><div class="legende"><h2>Une place<br>pour vous</h2><p data-etape="1">L’assiette au centre.</p><p data-etape="2">La fourchette à gauche.</p><p data-etape="3">Le couteau à droite, lame vers l’assiette.</p><p data-etape="4">La serviette fleurie sur l’assiette.</p></div><div class="place" aria-hidden="true"><div class="porcelaine" data-etape="1"><div class="lisere"></div></div><div class="ustensile gauche" data-etape="2"><svg viewBox="0 0 50 320" fill="none"><path d="M6 6L5 68Q5 83 18 91L17 135L11 299Q11 314 25 315Q39 314 39 299L33 135L32 91Q45 83 45 68L44 6L40 6L37 66L31 66L29 6L25 6L23 66L17 66L15 6L11 6L10 66L8 66Z" fill="#C3C6B9" stroke="#FDF8E9" stroke-width="1.2"></path></svg></div><div class="ustensile droite" data-etape="3"><svg viewBox="0 0 50 320" fill="none"><path d="M36 6Q6 18 7 103L8 153Q10 166 22 170L14 298Q13 314 29 315Q43 314 42 298L36 165Z" fill="#D4D5C8" stroke="#FDF8E9" stroke-width="1.2"></path></svg></div><div class="linge" data-etape="4"><div class="medaillon"><img src="images/serviette.svg" alt="Serviette en lin écru ornée de petites fleurs blanches" width="821" height="1280" loading="lazy"></div></div></div></div></div>
 </section>
 
 <section class="compo compo-31f1eb9b" id="venir">
