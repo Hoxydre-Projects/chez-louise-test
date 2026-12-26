@@ -128,20 +128,10 @@
      "texte": "Aucun plat ni tarif public vérifié n’est disponible dans les sources consultées.\nPlats : à compléter\nPrix : à compléter"
     },
     {
-     "type": "menu",
+     "type": "scene",
      "ancre": "a-demander",
-     "titre": "La carte",
-     "texte": "Les plats et tarifs seront ajoutés ici dès qu’une source publique vérifiable sera disponible. Les informations manquantes restent séparées pour éviter toute confusion.",
-     "note": "Plats et prix à compléter",
-     "rubriques": [
-      {
-       "titre": "Plats",
-       "texte": "Aucun plat vérifié n’est présenté pour le moment.",
-       "photo": "serviette",
-       "plats": []
-      }
-     ],
-     "langue": "fr"
+     "html": "<div class=\"table-louise\"><figure class=\"linge\" data-entre=\"pose\"><img data-photo=\"serviette\" alt=\"Serviette en lin écru pliée, ornée de petites fleurs blanches\"></figure><div class=\"carte-ouverte\"><div class=\"feuillet plats\" data-entre=\"non\"><div class=\"filet\"><svg viewBox=\"0 0 160 88\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M80 81Q79 53 80 34M80 73Q56 61 39 43M80 68Q103 56 120 42M79 61Q56 61 52 48Q71 47 79 61ZM81 54Q98 38 109 43Q102 57 81 54Z\"/><path d=\"M80 25C60 13 75 1 80 15C86 1 100 13 86 23C104 17 105 35 87 31C98 46 81 48 80 33C74 48 60 39 73 29C53 34 58 16 74 23Z\"/><circle cx=\"80\" cy=\"26\" r=\"4\"/><path d=\"M39 43C21 45 22 31 34 35C23 21 40 19 41 33C48 20 59 34 45 40Q48 49 39 43ZM120 42C109 31 122 22 126 34C132 19 145 32 133 40C147 46 131 55 126 43Q116 52 120 42Z\"/></svg><p><span>Plats :</span> à compléter</p><svg class=\"rameau\" viewBox=\"0 0 120 34\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\"><path d=\"M9 10Q60 40 111 10M39 22Q23 25 18 14M46 24Q37 8 27 10M81 22Q97 25 102 14M74 24Q83 8 93 10M60 26Q49 17 60 8Q71 17 60 26Z\"/></svg></div></div><div class=\"feuillet prix\" data-entre=\"non\"><div class=\"filet\"><svg viewBox=\"0 0 160 88\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M80 81Q79 53 80 34M80 73Q56 61 39 43M80 68Q103 56 120 42M79 61Q56 61 52 48Q71 47 79 61ZM81 54Q98 38 109 43Q102 57 81 54Z\"/><path d=\"M80 25C60 13 75 1 80 15C86 1 100 13 86 23C104 17 105 35 87 31C98 46 81 48 80 33C74 48 60 39 73 29C53 34 58 16 74 23Z\"/><circle cx=\"80\" cy=\"26\" r=\"4\"/><path d=\"M39 43C21 45 22 31 34 35C23 21 40 19 41 33C48 20 59 34 45 40Q48 49 39 43ZM120 42C109 31 122 22 126 34C132 19 145 32 133 40C147 46 131 55 126 43Q116 52 120 42Z\"/></svg><p><span>Prix :</span> à compléter</p><svg class=\"rameau\" viewBox=\"0 0 120 34\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\"><path d=\"M9 10Q60 40 111 10M39 22Q23 25 18 14M46 24Q37 8 27 10M81 22Q97 25 102 14M74 24Q83 8 93 10M60 26Q49 17 60 8Q71 17 60 26Z\"/></svg></div></div></div></div>",
+     "css": "&{padding:clamp(1rem,3vw,3rem) clamp(1rem,4vw,3rem) clamp(2rem,5vw,5rem);overflow:clip}.table-louise{position:relative;isolation:isolate;max-width:72rem;margin:0 auto;display:grid;align-items:center;padding:1.5rem 0 3rem}.linge{position:absolute;z-index:0;right:0;bottom:0;width:43%;height:92%;margin:0;overflow:hidden;border-radius:48% 48% 3px 3px;box-shadow:0 10px 24px #38241720}.linge img{display:block;width:100%;height:100%;object-fit:cover}.carte-ouverte{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1fr);width:88%;max-width:56rem;perspective:1400px;box-shadow:0 15px 28px #49321d29,0 3px 5px #49321d1a}.feuillet{box-sizing:border-box;min-width:0;padding:11px;color:#762939;background-color:#fff6df;background-image:repeating-linear-gradient(105deg,#8d653708 0 1px,transparent 1px 4px)}.plats{box-shadow:inset 0 -18px 20px -19px #63452388;transform-origin:bottom center}.prix{background-color:#fbefd5;box-shadow:inset 0 16px 20px -19px #63452388;transform-origin:top center}.filet{box-sizing:border-box;min-height:12rem;height:100%;border:4px double #842f42;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.65rem;padding:1rem .5rem;text-align:center}.filet svg{display:block;width:5.5rem;max-width:70%;height:auto;flex-shrink:0}.filet .rameau{width:4.5rem}.filet p{margin:0;color:#762939;font-family:var(--corps);font-size:clamp(1.1rem,2vw,1.45rem);line-height:1.4}.filet p span{display:block;font-family:var(--titre);font-size:clamp(2rem,4.5vw,3.7rem);line-height:1.15;margin-bottom:.2rem}.prix .filet svg:first-child{transform:scaleX(-1)}@media(min-width:52rem){.table-louise{padding:3rem 0}.linge{width:31%;height:100%}.carte-ouverte{width:81%;grid-template-columns:repeat(2,minmax(0,1fr))}.feuillet{padding:17px}.plats{box-shadow:inset -24px 0 26px -23px #63452399;transform-origin:right center}.prix{box-shadow:inset 24px 0 26px -23px #63452388;transform-origin:left center}.filet{min-height:clamp(23rem,34vw,31rem);gap:1.75rem;padding:2rem 1rem}.filet svg{width:9rem}.filet .rameau{width:7rem}}@keyframes louise-deplie{from{transform:rotateX(-32deg)}to{transform:rotateX(0deg)}}@keyframes louise-ouvre{from{transform:rotateY(38deg)}to{transform:rotateY(0deg)}}@media(prefers-reduced-motion:no-preference){@supports(animation-timeline:view()){.prix{animation:louise-deplie linear both;animation-timeline:view();animation-range:entry 0% entry 65%}}}@media(min-width:52rem) and (prefers-reduced-motion:no-preference){@supports(animation-timeline:view()){.prix{animation-name:louise-ouvre}}}"
     },
     {
      "type": "questions",
@@ -184,6 +174,6 @@
  "pieces": {},
  "pages": {
   "index.html": "a9341fea1dc0f691",
-  "carte.html": "9fd1d47fe425f744"
+  "carte.html": "a306d960fa3afded"
  }
 }

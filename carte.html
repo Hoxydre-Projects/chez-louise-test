@@ -10,6 +10,37 @@
 <link rel="stylesheet" href="style.css">
 <script src="kit.js" defer></script>
 <link rel="stylesheet" href="biblio/bouton-volet.css">
+<style>
+.compo-aadec833 { padding: clamp(1rem,3vw,3rem) clamp(1rem,4vw,3rem) clamp(2rem,5vw,5rem); overflow: clip; }
+.compo-aadec833 .table-louise { position: relative; isolation: isolate; max-width: 72rem; margin: 0 auto; display: grid; align-items: center; padding: 1.5rem 0 3rem; }
+.compo-aadec833 .linge { position: absolute; z-index: 0; right: 0; bottom: 0; width: 43%; height: 92%; margin: 0; overflow: hidden; border-radius: 48% 48% 3px 3px; box-shadow: 0 10px 24px #38241720; }
+.compo-aadec833 .linge img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.compo-aadec833 .carte-ouverte { position: relative; z-index: 1; display: grid; grid-template-columns: minmax(0,1fr); width: 88%; max-width: 56rem; perspective: 1400px; box-shadow: 0 15px 28px #49321d29,0 3px 5px #49321d1a; }
+.compo-aadec833 .feuillet { box-sizing: border-box; min-width: 0; padding: 11px; color: #762939; background-color: #fff6df; background-image: repeating-linear-gradient(105deg,#8d653708 0 1px,transparent 1px 4px); }
+.compo-aadec833 .plats { box-shadow: inset 0 -18px 20px -19px #63452388; transform-origin: bottom center; }
+.compo-aadec833 .prix { background-color: #fbefd5; box-shadow: inset 0 16px 20px -19px #63452388; transform-origin: top center; }
+.compo-aadec833 .filet { box-sizing: border-box; min-height: 12rem; height: 100%; border: 4px double #842f42; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .65rem; padding: 1rem .5rem; text-align: center; }
+.compo-aadec833 .filet svg { display: block; width: 5.5rem; max-width: 70%; height: auto; flex-shrink: 0; }
+.compo-aadec833 .filet .rameau { width: 4.5rem; }
+.compo-aadec833 .filet p { margin: 0; color: #762939; font-family: var(--corps); font-size: clamp(1.1rem,2vw,1.45rem); line-height: 1.4; }
+.compo-aadec833 .filet p span { display: block; font-family: var(--titre); font-size: clamp(2rem,4.5vw,3.7rem); line-height: 1.15; margin-bottom: .2rem; }
+.compo-aadec833 .prix .filet svg:first-child { transform: scaleX(-1); }
+@media(min-width:52rem) { .compo-aadec833 .table-louise { padding: 3rem 0; }
+.compo-aadec833 .linge { width: 31%; height: 100%; }
+.compo-aadec833 .carte-ouverte { width: 81%; grid-template-columns: repeat(2,minmax(0,1fr)); }
+.compo-aadec833 .feuillet { padding: 17px; }
+.compo-aadec833 .plats { box-shadow: inset -24px 0 26px -23px #63452399; transform-origin: right center; }
+.compo-aadec833 .prix { box-shadow: inset 24px 0 26px -23px #63452388; transform-origin: left center; }
+.compo-aadec833 .filet { min-height: clamp(23rem,34vw,31rem); gap: 1.75rem; padding: 2rem 1rem; }
+.compo-aadec833 .filet svg { width: 9rem; }
+.compo-aadec833 .filet .rameau { width: 7rem; } }
+@keyframes compo-aadec833-louise-deplie { from { transform: rotateX(-32deg); } to { transform: rotateX(0deg); } }
+@keyframes compo-aadec833-louise-ouvre { from { transform: rotateY(38deg); } to { transform: rotateY(0deg); } }
+@media(prefers-reduced-motion:no-preference) { @supports(animation-timeline:view()) { .compo-aadec833 .prix { animation: compo-aadec833-louise-deplie linear both; animation-timeline: view(); animation-range: entry 0% entry 65%; } } }
+@media(min-width:52rem) and (prefers-reduced-motion:no-preference) { @supports(animation-timeline:view()) { .compo-aadec833 .prix { animation-name: compo-aadec833-louise-ouvre; } } }
+@media (prefers-reduced-motion: reduce) { .compo-aadec833, .compo-aadec833 *, .compo-aadec833 *::before, .compo-aadec833 *::after { animation: none !important; transition: none !important; } }
+@supports not (animation-timeline: view()) { .compo-aadec833, .compo-aadec833 *, .compo-aadec833 *::before, .compo-aadec833 *::after { animation: none !important; transition: none !important; } }
+</style>
 </head>
 <body>
 <header class="site-header">
@@ -24,6 +55,10 @@
 </header>
 <main>
 <section class="page-head"><div class="wrap"><h1>La carte de Chez Louise</h1><p class="lede">Aucun plat ni tarif public vérifié n’est disponible dans les sources consultées.</p><p>Plats : à compléter</p><p>Prix : à compléter</p></div></section>
+
+<section class="compo compo-aadec833" id="a-demander">
+<div class="table-louise"><figure class="linge" data-entre="pose"><img src="images/serviette.svg" alt="Serviette en lin écru pliée, ornée de petites fleurs blanches" width="821" height="1280" loading="lazy"></figure><div class="carte-ouverte"><div class="feuillet plats" data-entre="non"><div class="filet"><svg viewBox="0 0 160 88" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M80 81Q79 53 80 34M80 73Q56 61 39 43M80 68Q103 56 120 42M79 61Q56 61 52 48Q71 47 79 61ZM81 54Q98 38 109 43Q102 57 81 54Z"></path><path d="M80 25C60 13 75 1 80 15C86 1 100 13 86 23C104 17 105 35 87 31C98 46 81 48 80 33C74 48 60 39 73 29C53 34 58 16 74 23Z"></path><circle cx="80" cy="26" r="4"></circle><path d="M39 43C21 45 22 31 34 35C23 21 40 19 41 33C48 20 59 34 45 40Q48 49 39 43ZM120 42C109 31 122 22 126 34C132 19 145 32 133 40C147 46 131 55 126 43Q116 52 120 42Z"></path></svg><p><span>Plats :</span> à compléter</p><svg class="rameau" viewBox="0 0 120 34" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><path d="M9 10Q60 40 111 10M39 22Q23 25 18 14M46 24Q37 8 27 10M81 22Q97 25 102 14M74 24Q83 8 93 10M60 26Q49 17 60 8Q71 17 60 26Z"></path></svg></div></div><div class="feuillet prix" data-entre="non"><div class="filet"><svg viewBox="0 0 160 88" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M80 81Q79 53 80 34M80 73Q56 61 39 43M80 68Q103 56 120 42M79 61Q56 61 52 48Q71 47 79 61ZM81 54Q98 38 109 43Q102 57 81 54Z"></path><path d="M80 25C60 13 75 1 80 15C86 1 100 13 86 23C104 17 105 35 87 31C98 46 81 48 80 33C74 48 60 39 73 29C53 34 58 16 74 23Z"></path><circle cx="80" cy="26" r="4"></circle><path d="M39 43C21 45 22 31 34 35C23 21 40 19 41 33C48 20 59 34 45 40Q48 49 39 43ZM120 42C109 31 122 22 126 34C132 19 145 32 133 40C147 46 131 55 126 43Q116 52 120 42Z"></path></svg><p><span>Prix :</span> à compléter</p><svg class="rameau" viewBox="0 0 120 34" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><path d="M9 10Q60 40 111 10M39 22Q23 25 18 14M46 24Q37 8 27 10M81 22Q97 25 102 14M74 24Q83 8 93 10M60 26Q49 17 60 8Q71 17 60 26Z"></path></svg></div></div></div></div>
+</section>
 
 <section class="section"><div class="wrap">
 <div class="section-head"><h2>Avant de commander</h2></div>
